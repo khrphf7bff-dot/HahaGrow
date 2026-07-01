@@ -24,7 +24,6 @@
         h1 { font-size: 28px; font-weight: 700; margin-bottom: 8px; color: #1d1d1f; }
         .subtitle { font-size: 15px; color: #86868b; margin-bottom: 32px; }
         h2 { font-size: 19px; font-weight: 600; margin-top: 32px; margin-bottom: 12px; color: #1d1d1f; }
-        h3 { font-size: 16px; font-weight: 600; margin-top: 20px; margin-bottom: 8px; color: #1d1d1f; }
         p, li { font-size: 15px; color: #424245; margin-bottom: 8px; }
         ul { padding-left: 24px; margin-bottom: 12px; }
         li { margin-bottom: 6px; }
@@ -37,6 +36,8 @@
         .lang-section { display: none; }
         .lang-section.active { display: block; }
         .footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid #e8e8ed; font-size: 13px; color: #86868b; text-align: center; }
+        .card { background: #f5f5f7; border-radius: 12px; padding: 20px; margin-bottom: 16px; }
+        .card h2 { margin-top: 0; }
     </style>
 </head>
 <body>
@@ -52,344 +53,316 @@
 <!-- 中文 -->
 <div class="lang-section active" id="lang-zh">
 <h1>隐私政策</h1>
-<p class="subtitle">轻松农夫 HahaGrow · 最后更新：2026年6月26日</p>
+<p class="subtitle">轻松农夫 HahaGrow · 最后更新：2026年6月</p>
 
-<p>欢迎使用「轻松农夫」（HahaGrow）应用程序（以下简称"本应用"）。我们非常重视您的隐私保护。本隐私政策旨在向您说明我们如何收集、使用和保护您的个人信息。</p>
-
-<h2>1. 信息收集</h2>
-<h3>1.1 我们收集的信息</h3>
-<p>本应用可能收集以下类型的信息：</p>
+<div class="card">
+<h2>信息收集</h2>
+<p>轻松农夫不收集任何用户数据。</p>
 <ul>
-<li><strong>种植记录数据</strong>：您主动输入的蔬菜名称、种植日期、阶段记录、备注等</li>
-<li><strong>地块信息</strong>：您创建的地块名称、位置描述、环境属性</li>
-<li><strong>种子库存</strong>：您记录的种子名称、数量、过期日期</li>
-<li><strong>购物清单</strong>：您添加的购物项目</li>
-<li><strong>用户设置</strong>：城市、气候带、AI 配置等偏好设置</li>
-<li><strong>设备信息</strong>：用于光照测量的相机图像数据（仅实时分析，不保存图像）</li>
+<li>您的种植记录仅存储在您的设备本地和您的 iCloud 私有数据库中</li>
+<li>位置信息仅在获取天气时临时使用，不做持久存储</li>
+<li>我们不收集设备信息、不收集使用习惯、不收集任何个人身份信息</li>
 </ul>
+<p>我们无法访问您的任何数据，所有数据完全由您自己掌控。</p>
+</div>
 
-<h3>1.2 我们不收集的信息</h3>
-<p>本应用<strong>不会</strong>收集以下信息：</p>
+<div class="card">
+<h2>信息使用</h2>
+<p>轻松农夫不收集、不传输、不分析您的任何数据。</p>
 <ul>
-<li>身份证号、银行账户等敏感个人信息</li>
-<li>精确的 GPS 定位信息（城市选择为手动操作）</li>
-<li>通讯录、短信、通话记录</li>
-<li>浏览器历史记录</li>
-<li>社交媒体账号信息</li>
+<li>种植记录功能：数据仅存于您的设备/iCloud，我们无法访问</li>
+<li>天气功能：位置信息仅发送至天气服务获取当地气象，不包含身份信息</li>
+<li>AI 咨询功能：您的提问通过您配置的 AI 服务处理，我们不存储对话内容</li>
 </ul>
+<p>我们没有任何服务器存储用户数据，不用于广告推送或用户画像。</p>
+</div>
 
-<h2>2. 信息使用</h2>
-<p>我们收集的信息仅用于以下目的：</p>
+<div class="card">
+<h2>信息存储</h2>
+<p>所有数据存储完全由您掌控：</p>
 <ul>
-<li>提供种植管理、阶段追踪、任务提醒等核心功能</li>
-<li>生成种植建议和当季推荐</li>
-<li>保存您的偏好设置以提供个性化体验</li>
-<li>通过 iCloud 在您的设备间同步数据</li>
+<li>设备本地：种植记录存储在您的设备上，删除 App 即清除</li>
+<li>iCloud：通过 CloudKit 加密传输和存储在您的私有数据库中，仅您本人可访问</li>
+<li>我们没有任何云端服务器存储用户数据</li>
+<li>位置信息：仅在获取天气时临时使用，不做持久存储</li>
 </ul>
+<p>即使我们想，也无法访问您的任何数据。</p>
+</div>
 
-<h2>3. 数据存储与同步</h2>
-<h3>3.1 本地存储</h3>
-<p>您的数据通过 Apple SwiftData 框架存储在设备本地，受 iOS 系统级加密保护。</p>
-<h3>3.2 iCloud 同步</h3>
-<p>本应用使用 Apple CloudKit 将数据同步至您的 iCloud 私有数据库。同步数据受 Apple 隐私政策保护，仅您本人可访问，我们无法查看您的 iCloud 数据。</p>
-<h3>3.3 远程数据</h3>
-<p>本应用从云端下载蔬菜百科数据以更新内容。此过程不涉及任何用户个人信息的传输。</p>
-
-<h2>4. 第三方服务</h2>
-<h3>4.1 AI 功能</h3>
-<p>本应用集成了 AI 对话功能，您需要自行配置 AI 服务的 API Key。当您使用 AI 功能时，您的提问内容会发送至您所配置的 AI 服务提供商。请参阅对应服务商的隐私政策。</p>
-<h3>4.2 天气数据</h3>
-<p>本应用使用 Apple WeatherKit 获取天气信息，受 Apple 隐私政策约束。</p>
-<h3>4.3 内购服务</h3>
-<p>本应用使用 Apple StoreKit 2 处理付费购买，交易由 Apple 处理，我们不接触您的支付信息。</p>
-
-<h2>5. 数据安全</h2>
-<p>我们采取以下措施保护您的数据安全：</p>
+<div class="card">
+<h2>信息共享</h2>
+<p>我们不会向任何第三方出售、交易或转让您的个人信息。</p>
+<p>App 涉及的唯一外部数据交互：</p>
 <ul>
-<li>数据传输使用 HTTPS 加密</li>
-<li>本地数据受 iOS 系统级加密保护</li>
-<li>iCloud 同步使用 CloudKit 私有数据库，仅您可访问</li>
-<li>不收集、不存储、不传输您的支付信息</li>
+<li>天气服务：仅发送经纬度坐标获取气象数据，不包含身份信息</li>
+<li>AI 服务：AI 咨询时发送您的提问文本，由您配置的第三方 AI 服务处理</li>
 </ul>
+<p>除上述必要交互外，您的数据不会离开您的设备/iCloud。</p>
+</div>
 
-<h2>6. 数据删除</h2>
-<p>您可以随时通过以下方式删除您的数据：</p>
+<div class="card">
+<h2>您的权利</h2>
+<p>您对个人数据享有以下权利：</p>
 <ul>
-<li>在应用内删除单条记录</li>
-<li>在应用设置中清除所有数据</li>
-<li>卸载应用将删除所有本地数据</li>
-<li>通过 iCloud 设置管理云端数据</li>
+<li>查看权：随时查看您的种植记录数据</li>
+<li>删除权：删除单条记录或清除全部数据</li>
+<li>位置控制权：可在系统设置中随时关闭定位权限</li>
+<li>iCloud 控制权：可在系统设置中关闭 iCloud 同步</li>
 </ul>
+</div>
 
-<h2>7. 儿童隐私</h2>
-<p>本应用不面向 13 岁以下儿童，我们不会故意收集儿童的个人信息。</p>
+<div class="card">
+<h2>未成年人保护</h2>
+<p>轻松农夫不面向14岁以下未成年人。我们不会故意收集未成年人的个人信息。如发现误收集，请联系我们删除。</p>
+</div>
 
-<h2>8. 隐私政策变更</h2>
-<p>我们可能会不时更新本隐私政策。更新后将在本页面发布新版本并修改"最后更新日期"。继续使用本应用即表示您同意修订后的隐私政策。</p>
+<div class="card">
+<h2>政策更新</h2>
+<p>本政策可能不时更新。更新后的政策将在 App 内和本页面发布，重大变更将通过 App 内通知提醒您。继续使用即表示您同意修订后的政策。</p>
+</div>
 
-<h2>9. 联系我们</h2>
-<p>如果您对本隐私政策有任何疑问或建议，请通过以下方式联系我们：</p>
-<ul>
-<li>邮箱：dudu@easyfarmer.app</li>
-</ul>
+<div class="card">
+<h2>联系我们</h2>
+<p>邮箱：<a href="mailto:EasyFarmer@proton.me">EasyFarmer@proton.me</a></p>
+</div>
+
 <div class="footer">© 2026 轻松农夫 HahaGrow. 保留所有权利。</div>
 </div>
 
 <!-- English (US) -->
 <div class="lang-section" id="lang-en">
 <h1>Privacy Policy</h1>
-<p class="subtitle">HahaGrow · Last Updated: June 26, 2026</p>
+<p class="subtitle">HahaGrow · Last Updated: June 2026</p>
 
-<p>Welcome to HahaGrow. We take your privacy seriously. This Privacy Policy explains how we collect, use, and protect your personal information.</p>
-
-<h2>1. Information We Collect</h2>
-<h3>1.1 Information We Collect</h3>
-<p>This app may collect the following types of information:</p>
+<div class="card">
+<h2>Information Collection</h2>
+<p>HahaGrow does not collect any user data.</p>
 <ul>
-<li><strong>Planting Records</strong>: Vegetable names, planting dates, growth stage records, notes, etc. that you actively input</li>
-<li><strong>Plot Information</strong>: Plot names, location descriptions, and environmental attributes you create</li>
-<li><strong>Seed Inventory</strong>: Seed names, quantities, and expiration dates you record</li>
-<li><strong>Shopping List</strong>: Shopping items you add</li>
-<li><strong>User Settings</strong>: City, climate zone, AI configuration, and other preferences</li>
-<li><strong>Device Information</strong>: Camera image data for light measurement (real-time analysis only, images are not saved)</li>
+<li>Your planting records are stored only on your device and in your private iCloud database</li>
+<li>Location information is used only temporarily when fetching weather data, and is not persisted</li>
+<li>We do not collect device information, usage habits, or any personally identifiable information</li>
 </ul>
+<p>We cannot access any of your data. All data is entirely under your control.</p>
+</div>
 
-<h3>1.2 Information We Do Not Collect</h3>
-<p>This app does <strong>NOT</strong> collect the following:</p>
+<div class="card">
+<h2>Information Usage</h2>
+<p>HahaGrow does not collect, transmit, or analyze any of your data.</p>
 <ul>
-<li>ID numbers, bank accounts, or other sensitive personal information</li>
-<li>Precise GPS location (city selection is manual)</li>
-<li>Contacts, SMS, or call history</li>
-<li>Browser history</li>
-<li>Social media account information</li>
+<li>Planting Records: Data exists only on your device/iCloud, we cannot access it</li>
+<li>Weather Feature: Location is sent only to the weather service to obtain local forecasts, with no identity information</li>
+<li>AI Consultation: Your questions are processed by the AI service you configured, we do not store conversations</li>
 </ul>
+<p>We have no servers storing user data, and we do not use data for advertising or user profiling.</p>
+</div>
 
-<h2>2. How We Use Information</h2>
-<p>The information we collect is used solely for:</p>
+<div class="card">
+<h2>Information Storage</h2>
+<p>All data storage is entirely under your control:</p>
 <ul>
-<li>Providing planting management, stage tracking, and task reminders</li>
-<li>Generating planting suggestions and seasonal recommendations</li>
-<li>Saving your preferences for a personalized experience</li>
-<li>Syncing data across your devices via iCloud</li>
+<li>Device Local: Planting records are stored on your device; deleting the app removes all data</li>
+<li>iCloud: Data is encrypted and stored in your private CloudKit database, accessible only by you</li>
+<li>We do not have any cloud servers storing user data</li>
+<li>Location: Used only temporarily when fetching weather, not persisted</li>
 </ul>
+<p>Even if we wanted to, we cannot access any of your data.</p>
+</div>
 
-<h2>3. Data Storage & Sync</h2>
-<h3>3.1 Local Storage</h3>
-<p>Your data is stored locally on your device using Apple's SwiftData framework, protected by iOS system-level encryption.</p>
-<h3>3.2 iCloud Sync</h3>
-<p>This app uses Apple CloudKit to sync data to your private iCloud database. Synced data is protected by Apple's Privacy Policy and is accessible only by you. We cannot access your iCloud data.</p>
-<h3>3.3 Remote Data</h3>
-<p>This app downloads vegetable encyclopedia data from the cloud to update content. This process does not involve any transmission of user personal information.</p>
-
-<h2>4. Third-Party Services</h2>
-<h3>4.1 AI Features</h3>
-<p>This app integrates AI chat features that require you to configure your own AI service API key. When you use AI features, your questions are sent to the AI service provider you configured. Please refer to the respective provider's privacy policy.</p>
-<h3>4.2 Weather Data</h3>
-<p>This app uses Apple WeatherKit for weather information, governed by Apple's Privacy Policy.</p>
-<h3>4.3 In-App Purchases</h3>
-<p>This app uses Apple StoreKit 2 for purchases. Transactions are handled by Apple, and we do not access your payment information.</p>
-
-<h2>5. Data Security</h2>
-<p>We take the following measures to protect your data:</p>
+<div class="card">
+<h2>Information Sharing</h2>
+<p>We do not sell, trade, or transfer your personal information to any third party.</p>
+<p>The only external data interactions in the app:</p>
 <ul>
-<li>Data transmission uses HTTPS encryption</li>
-<li>Local data is protected by iOS system-level encryption</li>
-<li>iCloud sync uses CloudKit private database, accessible only by you</li>
-<li>We do not collect, store, or transmit your payment information</li>
+<li>Weather Service: Only latitude/longitude coordinates are sent to obtain weather data, with no identity information</li>
+<li>AI Service: Your question text is sent to the AI service you configured for processing</li>
 </ul>
+<p>Other than these necessary interactions, your data never leaves your device/iCloud.</p>
+</div>
 
-<h2>6. Data Deletion</h2>
-<p>You can delete your data at any time by:</p>
+<div class="card">
+<h2>Your Rights</h2>
+<p>You have the following rights regarding your personal data:</p>
 <ul>
-<li>Deleting individual records within the app</li>
-<li>Clearing all data in app settings</li>
-<li>Uninstalling the app (deletes all local data)</li>
-<li>Managing cloud data through iCloud settings</li>
+<li>Right to Access: View your planting record data at any time</li>
+<li>Right to Deletion: Delete individual records or clear all data</li>
+<li>Location Control: Disable location permissions in system settings at any time</li>
+<li>iCloud Control: Disable iCloud sync in system settings</li>
 </ul>
+</div>
 
-<h2>7. Children's Privacy</h2>
-<p>This app is not directed at children under 13. We do not knowingly collect personal information from children.</p>
+<div class="card">
+<h2>Minor Protection</h2>
+<p>HahaGrow is not directed at children under 14. We do not knowingly collect personal information from minors. If any is inadvertently collected, please contact us to have it deleted.</p>
+</div>
 
-<h2>8. Changes to This Policy</h2>
-<p>We may update this Privacy Policy from time to time. Updates will be posted on this page with a revised "Last Updated" date. Continued use of the app constitutes acceptance of the revised policy.</p>
+<div class="card">
+<h2>Policy Updates</h2>
+<p>This policy may be updated from time to time. Updated policies will be published in the app and on this page. Significant changes will be notified through in-app notifications. Continued use constitutes acceptance of the revised policy.</p>
+</div>
 
-<h2>9. Contact Us</h2>
-<p>If you have any questions or suggestions about this Privacy Policy, please contact us:</p>
-<ul>
-<li>Email: dudu@easyfarmer.app</li>
-</ul>
+<div class="card">
+<h2>Contact Us</h2>
+<p>Email: <a href="mailto:EasyFarmer@proton.me">EasyFarmer@proton.me</a></p>
+</div>
+
 <div class="footer">© 2026 HahaGrow. All rights reserved.</div>
 </div>
 
 <!-- English (AU) -->
 <div class="lang-section" id="lang-au">
 <h1>Privacy Policy</h1>
-<p class="subtitle">HahaGrow · Last Updated: 26 June 2026</p>
+<p class="subtitle">HahaGrow · Last Updated: June 2026</p>
 
-<p>Welcome to HahaGrow. We take your privacy seriously. This Privacy Policy explains how we collect, use, and protect your personal information.</p>
-
-<h2>1. Information We Collect</h2>
-<h3>1.1 Information We Collect</h3>
-<p>This app may collect the following types of information:</p>
+<div class="card">
+<h2>Information Collection</h2>
+<p>HahaGrow does not collect any user data.</p>
 <ul>
-<li><strong>Planting Records</strong>: Vegetable names, planting dates, growth stage records, notes, etc. that you actively input</li>
-<li><strong>Plot Information</strong>: Plot names, location descriptions, and environmental attributes you create</li>
-<li><strong>Seed Inventory</strong>: Seed names, quantities, and expiry dates you record</li>
-<li><strong>Shopping List</strong>: Shopping items you add</li>
-<li><strong>User Settings</strong>: City, climate zone, AI configuration, and other preferences</li>
-<li><strong>Device Information</strong>: Camera image data for light measurement (real-time analysis only, images are not saved)</li>
+<li>Your planting records are stored only on your device and in your private iCloud database</li>
+<li>Location information is used only temporarily when fetching weather data, and is not persisted</li>
+<li>We do not collect device information, usage habits, or any personally identifiable information</li>
 </ul>
+<p>We cannot access any of your data. All data is entirely under your control.</p>
+</div>
 
-<h3>1.2 Information We Do Not Collect</h3>
-<p>This app does <strong>NOT</strong> collect the following:</p>
+<div class="card">
+<h2>Information Usage</h2>
+<p>HahaGrow does not collect, transmit, or analyse any of your data.</p>
 <ul>
-<li>ID numbers, bank accounts, or other sensitive personal information</li>
-<li>Precise GPS location (city selection is manual)</li>
-<li>Contacts, SMS, or call history</li>
-<li>Browser history</li>
-<li>Social media account information</li>
+<li>Planting Records: Data exists only on your device/iCloud, we cannot access it</li>
+<li>Weather Feature: Location is sent only to the weather service to obtain local forecasts, with no identity information</li>
+<li>AI Consultation: Your questions are processed by the AI service you configured, we do not store conversations</li>
 </ul>
+<p>We have no servers storing user data, and we do not use data for advertising or user profiling.</p>
+</div>
 
-<h2>2. How We Use Information</h2>
-<p>The information we collect is used solely for:</p>
+<div class="card">
+<h2>Information Storage</h2>
+<p>All data storage is entirely under your control:</p>
 <ul>
-<li>Providing planting management, stage tracking, and task reminders</li>
-<li>Generating planting suggestions and seasonal recommendations</li>
-<li>Saving your preferences for a personalised experience</li>
-<li>Syncing data across your devices via iCloud</li>
+<li>Device Local: Planting records are stored on your device; deleting the app removes all data</li>
+<li>iCloud: Data is encrypted and stored in your private CloudKit database, accessible only by you</li>
+<li>We do not have any cloud servers storing user data</li>
+<li>Location: Used only temporarily when fetching weather, not persisted</li>
 </ul>
+<p>Even if we wanted to, we cannot access any of your data.</p>
+</div>
 
-<h2>3. Data Storage & Sync</h2>
-<h3>3.1 Local Storage</h3>
-<p>Your data is stored locally on your device using Apple's SwiftData framework, protected by iOS system-level encryption.</p>
-<h3>3.2 iCloud Sync</h3>
-<p>This app uses Apple CloudKit to sync data to your private iCloud database. Synced data is protected by Apple's Privacy Policy and is accessible only by you. We cannot access your iCloud data.</p>
-<h3>3.3 Remote Data</h3>
-<p>This app downloads vegetable encyclopaedia data from the cloud to update content. This process does not involve any transmission of user personal information.</p>
-
-<h2>4. Third-Party Services</h2>
-<h3>4.1 AI Features</h3>
-<p>This app integrates AI chat features that require you to configure your own AI service API key. When you use AI features, your questions are sent to the AI service provider you configured. Please refer to the respective provider's privacy policy.</p>
-<h3>4.2 Weather Data</h3>
-<p>This app uses Apple WeatherKit for weather information, governed by Apple's Privacy Policy.</p>
-<h3>4.3 In-App Purchases</h3>
-<p>This app uses Apple StoreKit 2 for purchases. Transactions are handled by Apple, and we do not access your payment information.</p>
-
-<h2>5. Data Security</h2>
-<p>We take the following measures to protect your data:</p>
+<div class="card">
+<h2>Information Sharing</h2>
+<p>We do not sell, trade, or transfer your personal information to any third party.</p>
+<p>The only external data interactions in the app:</p>
 <ul>
-<li>Data transmission uses HTTPS encryption</li>
-<li>Local data is protected by iOS system-level encryption</li>
-<li>iCloud sync uses CloudKit private database, accessible only by you</li>
-<li>We do not collect, store, or transmit your payment information</li>
+<li>Weather Service: Only latitude/longitude coordinates are sent to obtain weather data, with no identity information</li>
+<li>AI Service: Your question text is sent to the AI service you configured for processing</li>
 </ul>
+<p>Other than these necessary interactions, your data never leaves your device/iCloud.</p>
+</div>
 
-<h2>6. Data Deletion</h2>
-<p>You can delete your data at any time by:</p>
+<div class="card">
+<h2>Your Rights</h2>
+<p>You have the following rights regarding your personal data:</p>
 <ul>
-<li>Deleting individual records within the app</li>
-<li>Clearing all data in app settings</li>
-<li>Uninstalling the app (deletes all local data)</li>
-<li>Managing cloud data through iCloud settings</li>
+<li>Right to Access: View your planting record data at any time</li>
+<li>Right to Deletion: Delete individual records or clear all data</li>
+<li>Location Control: Disable location permissions in system settings at any time</li>
+<li>iCloud Control: Disable iCloud sync in system settings</li>
 </ul>
+</div>
 
-<h2>7. Children's Privacy</h2>
-<p>This app is not directed at children under 13. We do not knowingly collect personal information from children.</p>
+<div class="card">
+<h2>Minor Protection</h2>
+<p>HahaGrow is not directed at children under 14. We do not knowingly collect personal information from minors. If any is inadvertently collected, please contact us to have it deleted.</p>
+</div>
 
-<h2>8. Changes to This Policy</h2>
-<p>We may update this Privacy Policy from time to time. Updates will be posted on this page with a revised "Last Updated" date. Continued use of the app constitutes acceptance of the revised policy.</p>
+<div class="card">
+<h2>Policy Updates</h2>
+<p>This policy may be updated from time to time. Updated policies will be published in the app and on this page. Significant changes will be notified through in-app notifications. Continued use constitutes acceptance of the revised policy.</p>
+</div>
 
-<h2>9. Contact Us</h2>
-<p>If you have any questions or suggestions about this Privacy Policy, please contact us:</p>
-<ul>
-<li>Email: dudu@easyfarmer.app</li>
-</ul>
+<div class="card">
+<h2>Contact Us</h2>
+<p>Email: <a href="mailto:EasyFarmer@proton.me">EasyFarmer@proton.me</a></p>
+</div>
+
 <div class="footer">© 2026 HahaGrow. All rights reserved.</div>
 </div>
 
 <!-- 日本語 -->
 <div class="lang-section" id="lang-ja">
 <h1>プライバシーポリシー</h1>
-<p class="subtitle">HahaGrow 軽松農夫 · 最終更新日：2026年6月26日</p>
+<p class="subtitle">HahaGrow 軽松農夫 · 最終更新：2026年6月</p>
 
-<p>「HahaGrow」（轻松农夫、以下「本アプリ」）をご利用いただきありがとうございます。本アプリはお客様のプライバシーを重要視しています。本プライバシーポリシーは、お客様の個人情報をどのように収集、使用、保護するかについて説明するものです。</p>
-
-<h2>1. 情報収集</h2>
-<h3>1.1 収集する情報</h3>
-<p>本アプリは以下の種類の情報を収集する場合があります：</p>
+<div class="card">
+<h2>情報収集</h2>
+<p>HahaGrowはいかなるユーザーデータも収集しません。</p>
 <ul>
-<li><strong>栽培記録データ</strong>：お客様が入力した野菜名、植え付け日、生育段階の記録、メモなど</li>
-<li><strong>区画情報</strong>：お客様が作成した区画名、位置の説明、環境属性</li>
-<li><strong>種の在庫</strong>：お客様が記録した種の名前、数量、有効期限</li>
-<li><strong>買い物リスト</strong>：お客様が追加した買い物項目</li>
-<li><strong>ユーザー設定</strong>：都市、気候帯、AI設定などの環境設定</li>
-<li><strong>デバイス情報</strong>：光測定用のカメラ画像データ（リアルタイム解析のみ、画像は保存しません）</li>
+<li>お客様の栽培記録はデバイスのローカルおよびお客様のiCloudプライベートデータベースにのみ保存されます</li>
+<li>位置情報は天気データの取得時にのみ一時的に使用され、永続的に保存されません</li>
+<li>デバイス情報、使用習慣、個人識別情報を一切収集しません</li>
 </ul>
+<p>当社はお客様のデータにアクセスできません。すべてのデータはお客様ご自身の管理下にあります。</p>
+</div>
 
-<h3>1.2 収集しない情報</h3>
-<p>本アプリは以下の情報を<strong>収集しません</strong>：</p>
+<div class="card">
+<h2>情報の利用</h2>
+<p>HahaGrowはお客様のデータを収集、送信、分析しません。</p>
 <ul>
-<li>身分証番号、銀行口座などの機密個人情報</li>
-<li>正確なGPS位置情報（都市の選択は手動操作です）</li>
-<li>連絡先、SMS、通話履歴</li>
-<li>ブラウザの履歴</li>
-<li>ソーシャルメディアのアカウント情報</li>
+<li>栽培記録機能：データはお客様のデバイス/iCloudにのみ存在し、当社はアクセスできません</li>
+<li>天気機能：位置情報は天気サービスに送信され地域の天気予報を取得する際にのみ使用され、身元情報は含まれません</li>
+<li>AI相談機能：お客様の質問はお客様が設定したAIサービスによって処理され、当社は会話内容を保存しません</li>
 </ul>
+<p>当社にはユーザーデータを保存するサーバーがなく、広告配信やユーザープロファイリングにデータを使用しません。</p>
+</div>
 
-<h2>2. 情報の利用</h2>
-<p>収集した情報は以下の目的でのみ使用されます：</p>
+<div class="card">
+<h2>情報の保存</h2>
+<p>すべてのデータ保存はお客様の管理下にあります：</p>
 <ul>
-<li>栽培管理、段階追跡、タスクリマインダーなどの中核機能の提供</li>
-<li>栽培アドバイスと旬の推奨の生成</li>
-<li>パーソナライズされた体験を提供するための設定の保存</li>
-<li>iCloudを通じてデバイス間でデータを同期</li>
+<li>デバイスローカル：栽培記録はデバイスに保存され、アプリを削除するとすべてのデータが消去されます</li>
+<li>iCloud：CloudKitによって暗号化送信および保存され、お客様本人のみアクセス可能です</li>
+<li>当社にはユーザーデータを保存するクラウドサーバーがありません</li>
+<li>位置情報：天気取得時にのみ一時的に使用され、永続的に保存されません</li>
 </ul>
+<p>当社がアクセスしようとしても、お客様のデータにアクセスすることはできません。</p>
+</div>
 
-<h2>3. データの保存と同期</h2>
-<h3>3.1 ローカル保存</h3>
-<p>お客様のデータはAppleのSwiftDataフレームワークを使用してデバイスのローカルに保存され、iOSシステムレベルの暗号化によって保護されています。</p>
-<h3>3.2 iCloud同期</h3>
-<p>本アプリはApple CloudKitを使用して、お客様のiCloudプライベートデータベースにデータを同期します。同期されたデータはAppleのプライバシーポリシーによって保護され、お客様本人のみがアクセスできます。当社はお客様のiCloudデータにアクセスできません。</p>
-<h3>3.3 リモートデータ</h3>
-<p>本アプリはコンテンツを更新するため、クラウドから野菜百科事典データをダウンロードします。この過程でユーザーの個人情報の送信は一切行われません。</p>
-
-<h2>4. サードパーティサービス</h2>
-<h3>4.1 AI機能</h3>
-<p>本アプリにはAIチャット機能が統合されており、お客様がAIサービスのAPIキーを自身で設定する必要があります。AI機能を使用する際、お客様の質問内容は設定したAIサービスプロバイダーに送信されます。各プロバイダーのプライバシーポリシーをご参照ください。</p>
-<h3>4.2 天気データ</h3>
-<p>本アプリはApple WeatherKitを使用して天気情報を取得しており、Appleのプライバシーポリシーに準拠しています。</p>
-<h3>4.3 アプリ内課金</h3>
-<p>本アプリはApple StoreKit 2を使用して購入を処理します。取引はAppleによって処理され、当社はお客様の支払い情報にアクセスしません。</p>
-
-<h2>5. データセキュリティ</h2>
-<p>当社は以下の措置を講じてデータを保護しています：</p>
+<div class="card">
+<h2>情報の共有</h2>
+<p>当社はお客様の個人情報をいかなる第三者にも販売、取引、譲渡しません。</p>
+<p>アプリ内の唯一の外部データ通信：</p>
 <ul>
-<li>データ送信はHTTPS暗号化を使用</li>
-<li>ローカルデータはiOSシステムレベルの暗号化で保護</li>
-<li>iCloud同期はCloudKitプライベートデータベースを使用し、お客様のみアクセス可能</li>
-<li>お客様の支払い情報を収集、保存、送信しません</li>
+<li>天気サービス：緯度・経度座標のみを送信して天気データを取得し、身元情報は含まれません</li>
+<li>AIサービス：AI相談時にお客様の質問テキストがお客様が設定したAIサービスに送信されて処理されます</li>
 </ul>
+<p>これらの必要な通信を除き、お客様のデータがデバイス/iCloudから離れることはありません。</p>
+</div>
 
-<h2>6. データの削除</h2>
-<p>お客様は以下の方法でいつでもデータを削除できます：</p>
+<div class="card">
+<h2>お客様の権利</h2>
+<p>お客様は個人データについて以下の権利を有します：</p>
 <ul>
-<li>アプリ内で個別の記録を削除</li>
-<li>アプリの設定ですべてのデータを消去</li>
-<li>アプリをアンインストール（すべてのローカルデータが削除されます）</li>
-<li>iCloudの設定からクラウドデータを管理</li>
+<li>アクセス権：栽培記録データをいつでも確認できます</li>
+<li>削除権：個別の記録を削除またはすべてのデータを消去できます</li>
+<li>位置情報の制御権：システム設定でいつでも位置情報権限を無効にできます</li>
+<li>iCloudの制御権：システム設定でiCloud同期を無効にできます</li>
 </ul>
+</div>
 
-<h2>7. 児童のプライバシー</h2>
-<p>本アプリは13歳未満の児童を対象としていません。当社は意図的に児童の個人情報を収集することはありません。</p>
+<div class="card">
+<h2>未成年者の保護</h2>
+<p>HahaGrowは14歳未満の未成年者を対象としていません。当社は意図的に未成年者の個人情報を収集しません。誤って収集された場合は、ご連絡いただければ削除いたします。</p>
+</div>
 
-<h2>8. プライバシーポリシーの変更</h2>
-<p>当社は本プライバシーポリシーを随時更新する場合があります。更新後、本ページに新しいバージョンを掲載し、「最終更新日」を変更します。本アプリの継続利用は、改訂されたポリシーに同意したものとみなされます。</p>
+<div class="card">
+<h2>ポリシーの更新</h2>
+<p>本ポリシーは随時更新される場合があります。更新されたポリシーはアプリ内および本ページに掲載され、重要な変更はアプリ内通知でお知らせします。本アプリの継続利用は、改訂されたポリシーに同意したものとみなされます。</p>
+</div>
 
-<h2>9. お問い合わせ</h2>
-<p>本プライバシーポリシーに関するご質問やご提案は、以下までお問い合わせください：</p>
-<ul>
-<li>メール：dudu@easyfarmer.app</li>
-</ul>
+<div class="card">
+<h2>お問い合わせ</h2>
+<p>メール：<a href="mailto:EasyFarmer@proton.me">EasyFarmer@proton.me</a></p>
+</div>
+
 <div class="footer">© 2026 HahaGrow 軽松農夫. All rights reserved.</div>
 </div>
 
